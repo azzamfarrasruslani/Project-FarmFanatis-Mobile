@@ -27,11 +27,11 @@ class LoginScreen extends StatelessWidget {
                   child: Stack(
                     children: [
                       Positioned(
-                        top: 90,
+                        top: 30,
                         right: 30,
                         child: Image.asset(
                           'assets/images/duck.png',
-                          height: 250,
+                          height: 280,
                         ),
                       ),
                       Positioned(
@@ -99,7 +99,15 @@ class LoginScreen extends StatelessWidget {
                         ),
                         const SizedBox(height: 20),
 
-                        // Email
+                        // ======== Email ========
+                        const Text(
+                          'Email',
+                          style: TextStyle(
+                            fontWeight: FontWeight.w600,
+                            fontSize: 16,
+                          ),
+                        ),
+                        const SizedBox(height: 6),
                         const TextField(
                           decoration: InputDecoration(
                             prefixIcon: Icon(Icons.email_outlined),
@@ -109,11 +117,34 @@ class LoginScreen extends StatelessWidget {
                                 Radius.circular(12),
                               ),
                             ),
+                            enabledBorder: OutlineInputBorder(
+                              borderRadius: BorderRadius.all(
+                                Radius.circular(12),
+                              ),
+                              borderSide: BorderSide(color: Colors.grey),
+                            ),
+                            focusedBorder: OutlineInputBorder(
+                              borderRadius: BorderRadius.all(
+                                Radius.circular(12),
+                              ),
+                              borderSide: BorderSide(
+                                color: AppColors.primary,
+                                width: 2,
+                              ),
+                            ),
                           ),
                         ),
                         const SizedBox(height: 16),
 
-                        // Password
+                        // ======== Password ========
+                        const Text(
+                          'Kata Sandi',
+                          style: TextStyle(
+                            fontWeight: FontWeight.w600,
+                            fontSize: 16,
+                          ),
+                        ),
+                        const SizedBox(height: 6),
                         const TextField(
                           obscureText: true,
                           decoration: InputDecoration(
@@ -125,10 +156,25 @@ class LoginScreen extends StatelessWidget {
                                 Radius.circular(12),
                               ),
                             ),
+                            enabledBorder: OutlineInputBorder(
+                              borderRadius: BorderRadius.all(
+                                Radius.circular(12),
+                              ),
+                              borderSide: BorderSide(color: Colors.grey),
+                            ),
+                            focusedBorder: OutlineInputBorder(
+                              borderRadius: BorderRadius.all(
+                                Radius.circular(12),
+                              ),
+                              borderSide: BorderSide(
+                                color: AppColors.primary,
+                                width: 2,
+                              ),
+                            ),
                           ),
                         ),
 
-                        // Lupa kata sandi
+                        // ======== Lupa Password ========
                         Align(
                           alignment: Alignment.centerRight,
                           child: TextButton(
@@ -145,7 +191,7 @@ class LoginScreen extends StatelessWidget {
 
                         const SizedBox(height: 8),
 
-                        // Tombol Masuk
+                        // ======== Tombol Masuk ========
                         SizedBox(
                           width: double.infinity,
                           height: 48,
@@ -177,7 +223,7 @@ class LoginScreen extends StatelessWidget {
 
                         const SizedBox(height: 16),
 
-                        // Divider
+                        // ======== Divider ========
                         Row(
                           children: const [
                             Expanded(child: Divider()),
@@ -191,7 +237,7 @@ class LoginScreen extends StatelessWidget {
 
                         const SizedBox(height: 16),
 
-                        // Google Button
+                        // ======== Tombol Google ========
                         SizedBox(
                           width: double.infinity,
                           height: 48,
